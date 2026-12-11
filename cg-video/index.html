@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Champlain Gardens | Retirement Living in Barry's Bay, Ontario</title>
+<meta name="description" content="Champlain Gardens, Barry's Bay, Ontario. Suites and studios, three meals daily, 24-hour staff, and a full activation program. Est. 2002. Book a tour today.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'DM Sans', sans-serif; background: #faf6ed; color: #2b2b2b; line-height: 1.6; font-size: 18px; }
+  h1, h2, h3 { font-family: 'Fraunces', serif; color: #1e4634; line-height: 1.15; }
+  a { color: inherit; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+
+  /* ---------- Hero landing ---------- */
+  .hero { position: relative; height: 100svh; min-height: 560px; overflow: hidden; background: #1e4634; }
+  .hero video, .hero .poster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .hero .poster { display: none; }
+  .hero .scrim { position: absolute; inset: 0; background: rgba(10, 26, 18, 0.18); pointer-events: none; }
+  .hero .brand { position: absolute; top: 26px; left: 30px; color: #fff; font-family: 'Fraunces', serif; font-size: 30px; font-weight: 600; text-shadow: 0 2px 14px rgba(0,0,0,0.45); letter-spacing: 0.2px; }
+  .hero .brand small { display: block; font-family: 'DM Sans', sans-serif; font-size: 13px; font-weight: 500; letter-spacing: 2.5px; text-transform: uppercase; opacity: 0.9; margin-top: 2px; }
+  .sound-btn { position: absolute; top: 28px; right: 30px; width: 48px; height: 48px; border-radius: 50%; border: 1.5px solid rgba(255,255,255,0.7); background: rgba(10,26,18,0.45); color: #fff; cursor: pointer; display: flex; align-items: center; justify-content: center; }
+  .sound-btn svg { width: 22px; height: 22px; }
+  .sound-btn:focus-visible, .enter-btn:focus-visible, .cta:focus-visible { outline: 3px solid #ffd977; outline-offset: 3px; }
+
+  .enter-btn { position: absolute; left: 58%; top: 78%; transform: translate(-50%, -50%); background: #e8b93e; color: #1e2a1a; border: none; border-radius: 999px; padding: 20px 44px; font-family: 'DM Sans', sans-serif; font-size: 21px; font-weight: 700; letter-spacing: 0.3px; cursor: pointer; box-shadow: 0 10px 30px rgba(0,0,0,0.45); transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease; animation: enterPulse 3.2s ease-in-out infinite; white-space: nowrap; }
+  .enter-btn:hover { transform: translate(-50%, -50%) scale(1.07); background: #f4c950; box-shadow: 0 14px 38px rgba(0,0,0,0.55), 0 0 0 10px rgba(232,185,62,0.25); animation: none; }
+  @keyframes enterPulse { 0%, 100% { box-shadow: 0 10px 30px rgba(0,0,0,0.45), 0 0 0 0 rgba(232,185,62,0.45); } 50% { box-shadow: 0 10px 30px rgba(0,0,0,0.45), 0 0 0 14px rgba(232,185,62,0); } }
+
+  .bird { position: absolute; top: 16%; left: -8%; width: 54px; opacity: 0; pointer-events: none; }
+  .bird.fly { opacity: 1; animation: birdFly 16s linear forwards, birdBob 2.2s ease-in-out infinite; }
+  @keyframes birdFly { from { left: -8%; } to { left: 108%; } }
+  @keyframes birdBob { 0%, 100% { margin-top: 0; } 50% { margin-top: -14px; } }
+
+  .contact-strip { position: absolute; left: 0; right: 0; bottom: 0; background: rgba(10,26,18,0.72); color: #fff; display: flex; flex-wrap: wrap; gap: 10px 28px; align-items: center; justify-content: center; padding: 14px 20px; font-size: 16px; }
+  .contact-strip a { color: #ffd977; font-weight: 700; text-decoration: none; }
+  .contact-strip a:hover { text-decoration: underline; }
+  .contact-strip .sep { opacity: 0.5; }
+
+  /* ---------- Inside sections ---------- */
+  .inside { padding: 90px 0 30px; }
+  .split { display: grid; grid-template-columns: 1fr 1.15fr; gap: 56px; align-items: center; padding: 56px 0; }
+  .eyebrow { color: #b07d1f; font-size: 14px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; margin-bottom: 14px; }
+  .split h2 { font-size: 46px; margin-bottom: 18px; }
+  .split p { font-size: 19px; color: #3d3d3d; margin-bottom: 16px; max-width: 520px; }
+  .trust { display: inline-block; background: #1e4634; color: #fff; border-radius: 12px; padding: 16px 22px; margin: 8px 0 22px; }
+  .trust strong { font-family: 'Fraunces', serif; font-size: 24px; display: block; line-height: 1.2; }
+  .trust span { font-size: 15px; opacity: 0.9; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; }
+  .cta { display: inline-block; background: #1e4634; color: #fff; text-decoration: none; font-weight: 700; padding: 15px 30px; border-radius: 999px; font-size: 18px; transition: transform 0.2s ease, background 0.2s ease; }
+  .cta:hover { transform: scale(1.04); background: #2a5c44; }
+  .cta.gold { background: #e8b93e; color: #1e2a1a; }
+  .cta.gold:hover { background: #f4c950; }
+  .media-box video, .media-box img { width: 100%; border-radius: 18px; display: block; box-shadow: 0 18px 44px rgba(30,70,52,0.22); background: #ddd; }
+  .media-box figcaption { font-size: 15px; color: #6b6b6b; margin-top: 10px; text-align: center; }
+
+  /* ---------- Gallery ---------- */
+  .gallery { padding: 40px 0 80px; }
+  .gallery h2 { font-size: 42px; text-align: center; margin-bottom: 12px; }
+  .gallery .sub { text-align: center; color: #555; font-size: 19px; margin-bottom: 40px; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .grid figure { overflow: hidden; border-radius: 16px; box-shadow: 0 10px 26px rgba(30,70,52,0.16); background: #e8e2d2; }
+  .grid img { width: 100%; height: 250px; object-fit: cover; display: block; transition: transform 0.5s ease; }
+  .grid figure:hover img { transform: scale(1.06); }
+  .grid figcaption { padding: 12px 16px; font-size: 16px; font-weight: 500; background: #fff; }
+  .reveal { opacity: 0; transform: translateY(26px); transition: opacity 0.7s ease, transform 0.7s ease; }
+  .reveal.visible { opacity: 1; transform: none; }
+
+  /* ---------- Amenities + contact ---------- */
+  .amenities { background: #fff; border-top: 1px solid #e5ddc6; border-bottom: 1px solid #e5ddc6; padding: 70px 0; }
+  .amenities h2 { font-size: 42px; margin-bottom: 30px; }
+  .amen-list { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 16px 40px; }
+  .amen-list li { font-size: 19px; padding-left: 38px; position: relative; }
+  .amen-list li svg { position: absolute; left: 0; top: 3px; width: 24px; height: 24px; }
+  .visit { padding: 80px 0; text-align: center; }
+  .visit h2 { font-size: 42px; margin-bottom: 14px; }
+  .visit p { font-size: 19px; color: #3d3d3d; margin-bottom: 10px; }
+  .visit .phones { font-size: 20px; margin: 22px 0; line-height: 1.9; }
+  .visit .phones a { color: #1e4634; font-weight: 700; text-decoration: none; }
+  .visit .phones a:hover { text-decoration: underline; }
+  footer { background: #1e4634; color: #d9e4d4; text-align: center; padding: 30px 20px; font-size: 15px; line-height: 1.8; }
+
+  /* ---------- Mobile: simple ---------- */
+  @media (max-width: 767px) {
+    body { font-size: 17px; }
+    .hero video { display: none; }
+    .hero .poster { display: block; }
+    .hero .brand { font-size: 24px; top: 20px; left: 20px; }
+    .sound-btn { display: none; }
+    .enter-btn { left: 50%; top: auto; bottom: 96px; transform: translateX(-50%); padding: 17px 34px; font-size: 19px; animation: none; box-shadow: 0 10px 26px rgba(0,0,0,0.5); }
+    .enter-btn:hover { transform: translateX(-50%) scale(1.04); }
+    .contact-strip { font-size: 14px; padding: 12px 12px; }
+    .inside { padding: 50px 0 10px; }
+    .split { grid-template-columns: 1fr; gap: 26px; padding: 34px 0; }
+    .split h2 { font-size: 33px; }
+    .split p { font-size: 18px; }
+    .grid { grid-template-columns: 1fr; }
+    .grid img { height: 230px; }
+    .amen-list { grid-template-columns: 1fr; }
+    .gallery h2, .amenities h2, .visit h2 { font-size: 32px; }
+    .bird { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ HERO LANDING ============ -->
+<section class="hero" id="top">
+  <video id="heroVideo" autoplay muted loop playsinline preload="auto"
+    poster="https://d2ol7oe51mr4n9.cloudfront.net/user_3Iv5vHVTU5KMylO87y5XIJZ1vUQ/ff9b1c67-7939-4b9a-80dc-45f8590852c7.jpg"
+    src="https://d8j0ntlcm91z4.cloudfront.net/user_3Iv5vHVTU5KMylO87y5XIJZ1vUQ/hf_20261101_054500_3bac5b27-aad4-490b-8156-6ceeb32a3437.mp4"></video>
+  <img class="poster" id="heroPoster" alt="Champlain Gardens retirement home in Barry's Bay, Ontario"
+    src="https://d2ol7oe51mr4n9.cloudfront.net/user_3Iv5vHVTU5KMylO87y5XIJZ1vUQ/ff9b1c67-7939-4b9a-80dc-45f8590852c7.jpg">
+  <div class="scrim"></div>
+  <div class="brand">Champlain Gardens<small>Barry's Bay, Ontario</small></div>
+  <button class="sound-btn" id="soundBtn" aria-label="Turn sound on or off">
+    <svg id="soundOffIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" fill="currentColor" stroke="none"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+    <svg id="soundOnIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" fill="currentColor" stroke="none"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9.5 9.5 0 0 1 0 13"/></svg>
+  </button>
+  <svg class="bird" id="bird" viewBox="0 0 54 24" fill="none" aria-hidden="true"><path d="M2 14 Q14 2 27 12 Q40 2 52 14" stroke="#1e2a1a" stroke-width="3" stroke-linecap="round"/></svg>
+  <button class="enter-btn" id="enterBtn">Enter Now</button>
+  <div class="contact-strip">
+    <span>Just looking? Reach us directly:</span>
+    <a href="tel:+16137569086">Call 613-756-9086 ext. 500</a>
+    <span class="sep">|</span>
+    <a href="mailto:info@champlaingardens.ca">info@champlaingardens.ca</a>
+  </div>
+</section>
+
+<!-- ============ INSIDE ============ -->
+<main class="inside" id="inside">
+  <div class="wrap">
+
+    <section class="split reveal">
+      <div>
+        <div class="eyebrow">Dining Together</div>
+        <h2>Meals shared with friends</h2>
+        <p>Step inside to the dining room, where residents and staff sit down together. Lunch comes with conversation, laughter, and a board game after the plates are cleared.</p>
+        <p>Three meals are served daily, in a bright room made for gathering.</p>
+        <div class="trust"><strong>Providing 24-hour care since 2002</strong><span>Champlain Gardens, Barry's Bay, Ontario</span></div>
+        <div class="cta-row">
+          <a class="cta gold" href="tel:+16137569086">Book a tour</a>
+          <a class="cta" href="mailto:info@champlaingardens.ca">Email us</a>
+        </div>
+      </div>
+      <figure class="media-box">
+        <video class="inside-video" autoplay muted loop playsinline preload="metadata"
+          poster="https://champlain-gardens-assets-djz2zdwgq-haroonsds-projects.vercel.app/img/dining-ai.jpg"
+          src="https://d8j0ntlcm91z4.cloudfront.net/user_3Iv5vHVTU5KMylO87y5XIJZ1vUQ/hf_20261101_053640_5ab7ff1c-ba9b-4b6d-908a-5320b3227098.mp4"></video>
+        <figcaption>Residents and staff sharing a meal and a game in the dining room.</figcaption>
+      </figure>
+    </section>
+
+    <section class="split reveal">
+      <div>
+        <div class="eyebrow">Living Room</div>
+        <h2>A quiet room that feels like home</h2>
+        <p>The living room is made for slow afternoons. Armchairs by the fireplace, sunlight through large windows, a cup of tea poured by staff, and time to read or chat with a neighbour.</p>
+        <p>It is the kind of room where residents settle in and feel at home.</p>
+        <div class="cta-row">
+          <a class="cta gold" href="tel:+16137569086">Book a tour</a>
+          <a class="cta" href="mailto:info@champlaingardens.ca">Email us</a>
+        </div>
+      </div>
+      <figure class="media-box">
+        <video class="inside-video" autoplay muted loop playsinline preload="metadata"
+          poster="https://champlain-gardens-assets-qf6shsbv2-haroonsds-projects.vercel.app/img/hero.jpg"
+          src="https://d8j0ntlcm91z4.cloudfront.net/user_3Iv5vHVTU5KMylO87y5XIJZ1vUQ/hf_20261101_053640_412155b0-c5a1-4ad6-bad7-d6f1760a7736.mp4"></video>
+        <figcaption>Tea by the fireplace in the living room.</figcaption>
+      </figure>
+    </section>
+
+  </div>
+</main>
+
+<!-- ============ GALLERY ============ -->
+<section class="gallery">
+  <div class="wrap">
+    <h2 class="reveal">Life at Champlain Gardens</h2>
+    <p class="sub reveal">Photos from around the home.</p>
+    <div class="grid">
+      <figure class="reveal"><img loading="lazy" alt="Resident bedroom at Champlain Gardens" src="https://champlaingardens.ca/wp-content/uploads/2022/05/DSC_5563-768x513.jpg"><figcaption>Resident bedroom</figcaption></figure>
+      <figure class="reveal"><img loading="lazy" alt="Suite living area at Champlain Gardens" src="https://champlaingardens.ca/wp-content/uploads/2022/05/DSC_5579-768x513.jpg"><figcaption>Suite living area</figcaption></figure>
+      <figure class="reveal"><img loading="lazy" alt="Common lounge with fireplace at Champlain Gardens" src="https://champlaingardens.ca/wp-content/uploads/2022/05/DSC_5592-768x513.jpg"><figcaption>Common lounge</figcaption></figure>
+      <figure class="reveal"><img loading="lazy" alt="Suite sitting area at Champlain Gardens" src="https://champlaingardens.ca/wp-content/uploads/2022/05/DSC_5500-768x513.jpg"><figcaption>Suite sitting area</figcaption></figure>
+      <figure class="reveal"><img loading="lazy" alt="Activities room at Champlain Gardens" src="https://champlaingardens.ca/wp-content/uploads/2022/05/DSC_5515-2-768x513.jpg"><figcaption>Activities room</figcaption></figure>
+      <figure class="reveal"><img loading="lazy" alt="Dining room at Champlain Gardens" src="https://champlain-gardens-assets-djz2zdwgq-haroonsds-projects.vercel.app/img/dining-ai.jpg"><figcaption>Dining room</figcaption></figure>
+      <figure class="reveal"><img loading="lazy" alt="Activity space at Champlain Gardens" src="https://champlain-gardens-assets-kr0a6y0kq-haroonsds-projects.vercel.app/img/activity-ai.jpg"><figcaption>Activity space</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHAT THE HOME PROVIDES ============ -->
+<section class="amenities">
+  <div class="wrap">
+    <h2 class="reveal">What the home provides</h2>
+    <ul class="amen-list">
+      <li class="reveal"><svg viewBox="0 0 24 24" fill="none" stroke="#1e4634" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Suites and studios in a range of sizes</li>
+      <li class="reveal"><svg viewBox="0 0 24 24" fill="none" stroke="#1e4634" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Three meals served daily in the dining room</li>
+      <li class="reveal"><svg viewBox="0 0 24 24" fill="none" stroke="#1e4634" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>24-hour staff on site</li>
+      <li class="reveal"><svg viewBox="0 0 24 24" fill="none" stroke="#1e4634" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>A full activation program of activities and entertainment</li>
+      <li class="reveal"><svg viewBox="0 0 24 24" fill="none" stroke="#1e4634" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Bright, tasteful common areas made for gathering</li>
+      <li class="reveal"><svg viewBox="0 0 24 24" fill="none" stroke="#1e4634" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Close to shopping, post office, banking, restaurants and the library in Barry's Bay</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ VISIT ============ -->
+<section class="visit">
+  <div class="wrap">
+    <h2 class="reveal">Come and see it in person</h2>
+    <p class="reveal">The best way to know the home is to walk through it. Call or email to book a tour.</p>
+    <p class="reveal">9 Stafford Street, RR1, Barry's Bay, Ontario K0J 1B0</p>
+    <div class="phones reveal">
+      Office: <a href="tel:+16137569086">613-756-9086 ext. 500</a><br>
+      Nursing office: <a href="tel:+16137569375">613-756-9375</a><br>
+      24-hour line: <a href="tel:+16476375606">647-637-5606</a><br>
+      Email: <a href="mailto:info@champlaingardens.ca">info@champlaingardens.ca</a>
+    </div>
+    <div class="cta-row reveal" style="justify-content:center">
+      <a class="cta gold" href="tel:+16137569086">Call to book a tour</a>
+      <a class="cta" href="mailto:info@champlaingardens.ca">Email us</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  Champlain Gardens, 9 Stafford Street, RR1, Barry's Bay, Ontario K0J 1B0<br>
+  Providing 24-hour care since 2002
+</footer>
+
+<script>
+  var isMobile = window.matchMedia('(max-width: 767px)').matches;
+  var heroVideo = document.getElementById('heroVideo');
+  var heroPoster = document.getElementById('heroPoster');
+
+  document.getElementById('enterBtn').addEventListener('click', function () {
+    document.getElementById('inside').scrollIntoView({ behavior: 'smooth' });
+  });
+
+  if (isMobile) {
+    heroVideo.style.display = 'none';
+    heroPoster.style.display = 'block';
+    document.querySelectorAll('.inside-video').forEach(function (v) {
+      v.removeAttribute('autoplay');
+      v.setAttribute('controls', '');
+      v.setAttribute('preload', 'metadata');
+      v.pause();
+    });
+  } else {
+    heroVideo.addEventListener('error', function () {
+      heroVideo.style.display = 'none';
+      heroPoster.style.display = 'block';
+    }, true);
+    heroVideo.play().catch(function () {});
+    document.querySelectorAll('.inside-video').forEach(function (v) {
+      v.play().catch(function () {});
+    });
+  }
+
+  var soundBtn = document.getElementById('soundBtn');
+  soundBtn.addEventListener('click', function () {
+    heroVideo.muted = !heroVideo.muted;
+    document.getElementById('soundOffIcon').style.display = heroVideo.muted ? 'block' : 'none';
+    document.getElementById('soundOnIcon').style.display = heroVideo.muted ? 'none' : 'block';
+    if (!heroVideo.muted) { heroVideo.play().catch(function () {}); }
+  });
+
+  var bird = document.getElementById('bird');
+  function flyBird() {
+    if (isMobile) { return; }
+    bird.classList.remove('fly');
+    void bird.offsetWidth;
+    bird.style.top = (10 + Math.random() * 22) + '%';
+    bird.classList.add('fly');
+    setTimeout(flyBird, 45000 + Math.random() * 30000);
+  }
+  setTimeout(flyBird, 9000);
+
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(function (el) { observer.observe(el); });
+</script>
+</body>
+</html>
